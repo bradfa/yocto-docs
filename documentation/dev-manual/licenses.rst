@@ -470,7 +470,7 @@ example:
 .. code-block:: shell
 
    # We built using the dunfell branch of the poky repo
-   $ git clone -b dunfell git://git.yoctoproject.org/poky
+   $ git clone -b dunfell https://git.yoctoproject.org/poky
    $ cd poky
    # We built using the release_branch for our layers
    $ git clone -b release_branch git://git.mycompany.com/meta-my-bsp-layer

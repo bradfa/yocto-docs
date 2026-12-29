@@ -27,7 +27,7 @@ these instances.
                              Changes and patches are first pushed to the
                              yocto-docs Git repository.  Later, they make it
                              into the poky Git repository found at
-                             git://git.yoctoproject.org/poky.
+                             https://git.yoctoproject.org/poky.
 
 Manual Organization
 ===================

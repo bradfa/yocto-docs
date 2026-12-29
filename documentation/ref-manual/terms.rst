@@ -417,7 +417,7 @@ universal, the list includes them just in case:
    :term:`Source Directory`
      This term refers to the directory structure
      created as a result of creating a local copy of the ``poky`` Git
-     repository ``git://git.yoctoproject.org/poky`` or expanding a
+     repository ``https://git.yoctoproject.org/poky`` or expanding a
      released ``poky`` tarball.
 
      .. note::
@@ -458,7 +458,7 @@ universal, the list includes them just in case:
 
      It is important to understand the differences between the Source
      Directory created by unpacking a released tarball as compared to
-     cloning ``git://git.yoctoproject.org/poky``. When you unpack a
+     cloning ``https://git.yoctoproject.org/poky``. When you unpack a
      tarball, you have an exact copy of the files based on the time of
      release --- a fixed release point. Any changes you make to your local
      files in the Source Directory are on top of the release and will

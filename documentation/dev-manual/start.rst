@@ -594,7 +594,7 @@ Follow these steps to create a local version of the upstream
    ``poky`` repository and uses the default name "poky" for your local
    repository::
 
-      $ git clone git://git.yoctoproject.org/poky
+      $ git clone https://git.yoctoproject.org/poky
       Cloning into 'poky'...
       remote: Counting objects: 432160, done.
       remote: Compressing objects: 100% (102056/102056), done.

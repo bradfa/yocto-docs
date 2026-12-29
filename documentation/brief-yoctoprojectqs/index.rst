@@ -92,7 +92,7 @@ commands to clone the Poky repository.
 
 .. code-block:: shell
 
-   $ git clone git://git.yoctoproject.org/poky
+   $ git clone https://git.yoctoproject.org/poky
    Cloning into 'poky'...
    remote: Counting
    objects: 432160, done. remote: Compressing objects: 100%
